@@ -82,4 +82,4 @@ Edit `PlaywrightDotnet/Program.cs` to customize the browser automation behavior.
 
 ## License
 
-This is an example repository for demonstration purposes.
+MIT
