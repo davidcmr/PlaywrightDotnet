@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PlaywrightDotnet.BrowserInstaller/PlaywrightDotnet.BrowserInstaller.csproj" />
+  <Project Path="PlaywrightDotnet/PlaywrightDotnet.csproj" />
+</Solution>
